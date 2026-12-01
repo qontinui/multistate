@@ -7,6 +7,8 @@
 
 A Python library for managing multiple simultaneous active states with intelligent pathfinding and coordinated transitions.
 
+> **Where this fits.** MultiState is a general-purpose library and does not depend on Qontinui. Qontinui is a **software factory**: AI agents develop software autonomously and in parallel against a **digital twin of the software-development process**, built on a mathematical model of that process and governed by served policy, gates and evidence. The library grew out of the model-based GUI-automation work Qontinui started from, and the [`qontinui`](https://github.com/qontinui/qontinui) core library (the only Qontinui repo that still does GUI automation) uses it for its state model.
+
 ## Overview
 
 Unlike traditional FSM libraries that assume a single active state, MultiState handles:
@@ -72,6 +74,7 @@ This library is based on research extending Model-based GUI Automation theory:
 - **Mathematical model**: Formal proofs of complexity reduction
 - **Related work**: Analysis of state machine approaches
 - **Implementation details**: See `paper/` directory
+- **Digital-twin extension**: the same state/transition modelling is being lifted from GUI environments to the software-development process, the basis of Qontinui's software factory. That theory is developed in [`qontinui-research`](https://github.com/qontinui/qontinui-research); it is not implemented by this library.
 
 ## Contributing
 
