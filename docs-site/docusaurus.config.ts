@@ -106,10 +106,6 @@ const config: Config = {
               href: "https://github.com/qontinui/multistate",
             },
             {
-              label: "Discussions",
-              href: "https://github.com/qontinui/multistate/discussions",
-            },
-            {
               label: "Issues",
               href: "https://github.com/qontinui/multistate/issues",
             },

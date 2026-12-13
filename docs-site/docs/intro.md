@@ -65,5 +65,4 @@ assert manager.get_active_states() == {dashboard, toolbar, sidebar}
 
 - **PyPI:** [pypi.org/project/multistate](https://pypi.org/project/multistate/)
 - **Documentation:** [qontinui.github.io/multistate](https://qontinui.github.io/multistate/)
-- **Discussions:** [GitHub Discussions](https://github.com/qontinui/multistate/discussions)
 - **Issues:** [GitHub Issues](https://github.com/qontinui/multistate/issues)

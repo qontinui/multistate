@@ -36,8 +36,8 @@ Be respectful, constructive, and collaborative. We're all here to build somethin
 
 ### Suggesting Features
 
-1. Check existing [Issues](https://github.com/qontinui/multistate/issues) and [Discussions](https://github.com/qontinui/multistate/discussions)
-2. Create a new discussion or issue describing:
+1. Check existing [Issues](https://github.com/qontinui/multistate/issues)
+2. Create a new issue describing:
    - The problem you're trying to solve
    - Your proposed solution
    - Example use cases
@@ -100,7 +100,7 @@ poetry run mypy src/
 - **Python**: Follow PEP 8, enforced by `ruff format` and `ruff check`
 - **Type hints**: Required for all public APIs
 - **Docstrings**: Google style for all public functions/classes
-- **Line length**: 88 characters
+- **Line length**: 100 characters (`[tool.ruff] line-length` in `pyproject.toml`)
 
 ## Testing
 
@@ -149,12 +149,11 @@ multistate/
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/qontinui/multistate/discussions)
 - Ask in an issue
 - Check the [documentation](https://qontinui.github.io/multistate/)
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License.
+This project is licensed under `AGPL-3.0-or-later`, and non-trivial contributions are made under the qontinui CLA, as "License & CLA" at the top of this document sets out.
 
 Thank you for contributing! 🎉

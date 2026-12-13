@@ -184,6 +184,5 @@ if path:
 
 ## Need Help?
 
-- Join our [Discussion Forum](https://github.com/qontinui/multistate/discussions)
 - Report issues on [GitHub](https://github.com/qontinui/multistate/issues)
 - Browse the [GitHub Repository](https://github.com/qontinui/multistate) - Source code and examples

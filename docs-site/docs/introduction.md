@@ -153,10 +153,7 @@ success = manager.execute_path(path)
 
 ## 🌟 Community
 
-MultiState is open-source and welcomes contributions:
+MultiState is open source. Outside pull requests are not accepted at present; bug reports are welcome on the issue tracker.
 
 - 💻 [GitHub Repository](https://github.com/qontinui/multistate)
-- 💬 [Discussion Forum](https://github.com/qontinui/multistate/discussions)
 - 🐛 [Issue Tracker](https://github.com/qontinui/multistate/issues)
-
-Join us in advancing the state of the art in state management!
